@@ -108,7 +108,6 @@
           <p>A fashion search across shops: type an ordinary query such as "black dress" and get clothes from several shops in one place.</p>
           <ul>
             <li><b>Go API and ingest pipeline</b>, PostgreSQL with pgvector, a SvelteKit front end, Terraform on AWS.</li>
-            <li><b>Archive before parse</b>: every scraped response is saved first, so a parser fix is tested by replaying saved responses. A new shop must pass a small probe run before a full run, and tests never call the paid API.</li>
           </ul>
           <div class="foot">
             <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>SvelteKit</li><li>AWS</li></ul>
