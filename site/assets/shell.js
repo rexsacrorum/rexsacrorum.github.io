@@ -42,13 +42,14 @@
       "Bogdan Novosad",
       "Staff Software Engineer · agentic development · Go, Rust, C#/.NET",
       "",
-      "2024 — now   Staff Software Engineer, Software Country. A learning management platform used by schools across Europe; leads agentic development in the company.",
+      "2024 — now   Staff Software Engineer, Software Country. Now billing for a subscription platform, in Go; before that a learning management platform used by schools across Europe, where I introduced agentic development.",
       "2018 — 2024  Senior Software Engineer, Aspose. Word layout algorithms; an online document viewer SaaS.",
       "2013 — 2018  Full-Stack Engineer, ADICOM. ASP.NET MVC, .NET Core services, Vue.js.",
       "",
       "the full version: [open cv](/cv/) · [cv.pdf](/Bogdan_Novosad_CV.pdf)"
     ],
     "projects.txt": [
+      "Emet       a software factory for companies: agents and scripts do the work, a person is called only where it matters.",
       "Wearbrands a fashion search across shops. [wearbrands.co](https://wearbrands.co/)",
       "TeoriaYa   practice for the Spanish driving theory test, for learners of Spanish. [teoriaya.com](https://teoriaya.com/)",
       "GliderMCP  local MCP servers that let coding agents ask a codebase exact questions. [glidermcp.com](https://glidermcp.com/)",
@@ -61,7 +62,7 @@
       "telegram  [t.me/rexsacrorum](https://t.me/rexsacrorum)"
     ],
     ".plan": [
-      "now: building [wearbrands.co](https://wearbrands.co/), a fashion search across shops: all brands in one place."
+      "now: building Emet, a software factory for companies. Code is almost free; human attention is not."
     ],
     ".last_review": [
       "The agents write all the code now. One person still reads it.",
