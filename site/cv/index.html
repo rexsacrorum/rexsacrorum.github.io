@@ -17,12 +17,12 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <script>try{var t=localStorage.getItem("scheme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=14">
+  <link rel="stylesheet" href="/assets/style.css?v=15">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-K4ZYFFEK0Q"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-K4ZYFFEK0Q");</script>
   <script src="/assets/theme.js?v=3" defer></script>
   <script src="/assets/term.js?v=4" defer></script>
-  <script src="/assets/shell.js?v=11" defer></script>
+  <script src="/assets/shell.js?v=12" defer></script>
 </head>
 <body>
   <header class="strip">
@@ -58,12 +58,11 @@
 
       <section aria-labelledby="summary">
         <h2 id="summary">Summary</h2>
-        <p>Staff engineer who introduced agentic development at my company: I designed its shared multi-agent workflow, write all my own code through it and teach it to other engineers in seminars. 13 years of experience in backend systems, SaaS products and developer tooling, the last two years on a European learning platform for schools. With the same approach I built and shipped my own products in Rust and Go. I own the whole slice from data model and API to frontend, CI/CD and infrastructure.</p>
+        <p>Staff engineer who introduced agentic development at my company: I designed its shared multi-agent workflow, taught it to other engineers in seminars and write all my own code through agents. 13 years of experience in backend systems, SaaS products and developer tooling, now on subscription billing and before that two years on a European learning platform for schools. With the same approach I build and ship my own products in Rust and Go. I own the whole slice from data model and API to frontend, CI/CD and infrastructure.</p>
         <ul>
-          <li>Designed the shared multi-agent workflow for Claude Code and GitHub Copilot at my company and run seminars on it for other engineers.</li>
-          <li>Built Wearbrands, a fashion search across shops, in Go, PostgreSQL with pgvector and SvelteKit.</li>
-          <li>Built TeoriaYa, a language-learning web app in Go, PostgreSQL and SvelteKit with a reviewed multilingual content pipeline.</li>
-          <li>Creator of GliderMCP: MCP tools for AI coding agents in Rust, C# and TypeScript. Glider has about 148K NuGet downloads.</li>
+          <li>Creator of Emet, a software factory that calls a person only where it is needed or improves quality.</li>
+          <li>Built Wearbrands, a fashion search, and TeoriaYa, a language-learning app, in Go, PostgreSQL and SvelteKit.</li>
+          <li>Creator of GliderMCP, MCP tools for AI coding agents. Glider has about 148K NuGet downloads.</li>
           <li>Open to full-time or B2B contract roles with remote teams in Europe or globally.</li>
         </ul>
       </section>
@@ -73,17 +72,30 @@
 
         <div class="entry">
           <div class="entry-head">
+            <h3>Staff Software Engineer — Subscription Billing</h3>
+            <span class="meta">Dec 2026 — Present</span>
+          </div>
+          <p class="org"><b>Software Country</b> · Direct contract, Remote</p>
+          <p>Subscription platform for an international education company. I build the billing service in Go and PostgreSQL that connects payments, usage credits and accounting.</p>
+          <ul>
+            <li>Work entirely through Claude Code - agents write the code, I decide what to build and approve what ships.</li>
+            <li>Built a panel that gathers my work in one place and shows what needs me next - one click opens a new or an earlier agent session with a ready prompt, and through its MCP server Claude checks regularly what there is to do.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
             <h3>Staff Software Engineer — Special Projects Team</h3>
-            <span class="meta">Oct 2024 — Present</span>
+            <span class="meta">Oct 2024 — Nov 2026</span>
           </div>
           <p class="org"><b>Software Country</b> · Direct contract, Remote</p>
           <p>Learning management platform used by schools and universities across Europe (~7M daily active users) - a long-lived .NET monolith with Svelte frontends and surrounding services.</p>
           <ul>
-            <li>Designed and maintain the company's shared agent workflow for Claude Code and GitHub Copilot - skills for the general workflow, end-to-end ticket delivery, localization terms and modernization assessment, and nine specialist roles from Jira research and architecture to a single source writer, independent reviewer, verifier and GitLab delivery.</li>
-            <li>Built the safety model into the workflow - one writer per set of files, review of the final diff by an agent that has not seen the reasoning, build and Playwright verification on a cheaper model, and no publishing, merging or ticket changes without explicit human approval; shipped it with a versioned installer and wrote the repository AGENTS.md.</li>
-            <li>Connected the agents to Jira, Confluence and GitLab through MCP, and to my own Glider and Scout servers for compiler-backed C# navigation and code search in a 300+ project solution.</li>
-            <li>Run seminars on agentic development for engineers in the company.</li>
-            <li>Since early 2026 delivered all my tickets through this workflow with my own review of every change - the SCORM player replacement, ports of legacy C++ and WebForms code to C# and Svelte, security fixes and build toolchain upgrades.</li>
+            <li>Designed and maintained the company's shared agent workflow for Claude Code and GitHub Copilot - skills and nine specialist roles that take a ticket from Jira research to review and delivery.</li>
+            <li>Built the safety model into the workflow - one writer per set of files, review of the final diff by an agent that has not seen the reasoning, and no publishing, merging or ticket changes without explicit human approval.</li>
+            <li>Connected the agents to Jira, Confluence and GitLab through MCP, and to my own Glider and Scout servers for C# navigation and code search in a 300+ project solution.</li>
+            <li>Ran seminars on agentic development for engineers in the company.</li>
+            <li>From early 2026 delivered all my tickets this way and reviewed every change - a new SCORM player, ports of legacy C++ and WebForms code to C# and Svelte, security fixes and build upgrades.</li>
             <li>Built backend features for the teacher AI toolkit - OpenAI Responses API with file processing so teachers generate tests and assignments from their own materials, per-tenant rate limits and usage reporting.</li>
           </ul>
         </div>
@@ -103,7 +115,7 @@
             <span class="meta">Jul 2013 — Sep 2018</span>
           </div>
           <p class="org"><b>ADICOM</b></p>
-          <p>Maintained and extended a legacy ASP.NET MVC monolith on .NET Framework, and built new projects as .NET Core microservices with REST APIs and Vue.js frontends (also MongoDB, AngularJS, Knockout.js, jQuery). Introduced unit testing with xUnit and AutoFixture.</p>
+          <p>Maintained and extended a legacy ASP.NET MVC monolith on .NET Framework, and built new projects as .NET Core microservices with REST APIs and Vue.js frontends. Introduced unit testing with xUnit and AutoFixture.</p>
         </div>
       </section>
 
@@ -112,14 +124,23 @@
 
         <div class="entry">
           <div class="entry-head">
+            <h3>Emet — Creator</h3>
+            <span class="meta">Dec 2026 — Present</span>
+          </div>
+          <p>A software factory for companies, in active development. Code has become almost free and human attention expensive, so Emet automates everything it can and calls a person only where that is needed or makes the result better.</p>
+          <ul>
+            <li>A workflow file in the repository sets the stages from plan to pull request and the points where a person decides.</li>
+            <li>Scripts run the checks, one agent reviews the change without seeing what its author said about it, and another tries it out and shows evidence for each criterion.</li>
+            <li>Go server and runner, PostgreSQL, React, and an MCP server that lets an assistant create and start tasks but not approve them.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
             <h3>Wearbrands — Creator</h3>
             <span class="meta">2026 — Present</span>
           </div>
-          <p>Fashion search across shops - an ordinary query such as "black dress" finds clothes from several shops in one place. <a href="https://wearbrands.co/">wearbrands.co</a></p>
-          <ul>
-            <li>Go API and ingest pipeline, PostgreSQL with pgvector, SvelteKit front end, Terraform on AWS.</li>
-            <li>Ingest guardrails in code - every response archived before parsing so parser fixes are tested by replaying saved responses, a probe run before a new shop's full run, and tests that never call the paid API.</li>
-          </ul>
+          <p>Fashion search across shops - an ordinary query such as "black dress" finds clothes from several shops in one place. Go API and ingest pipeline, PostgreSQL with pgvector, SvelteKit front end, Terraform on AWS. <a href="https://wearbrands.co/">wearbrands.co</a></p>
         </div>
 
         <div class="entry">
@@ -130,8 +151,8 @@
           <p>Practice for the Spanish driving-license theory test, for people who are still learning Spanish - learners answer the questions in Spanish and can see each one translated into their own language. Built end to end with AI agents. <a href="https://teoriaya.com/">teoriaya.com</a></p>
           <ul>
             <li>Go API (modular monolith with separate HTTP and AI-worker roles), PostgreSQL with sqlc and golang-migrate, SvelteKit learner and admin apps.</li>
-            <li>Content pipeline - idempotent import, AI-assisted rewriting, generated images, translations and glossary tooltips, each behind a staged human review gate before publishing.</li>
-            <li>Rulebook grounding - retrieval over the official traffic rulebook finds the rule behind a question, so content is checked against the source; local embeddings, a versioned vector index, and an evaluation set, also exposed to agents over MCP.</li>
+            <li>Content pipeline - AI-assisted rewriting, generated images, translations and glossary tooltips, each behind a human review gate before publishing.</li>
+            <li>Rulebook grounding - retrieval over the official traffic rulebook finds the rule behind a question, with local embeddings, a versioned vector index and an evaluation set.</li>
           </ul>
         </div>
 
@@ -140,13 +161,12 @@
             <h3>GliderMCP — Creator</h3>
             <span class="meta">Jan 2026 — Present</span>
           </div>
-          <p>Local MCP tools for coding agents, which I build and maintain. Glider gives agents compiler-based evidence for C#/.NET: navigation, diagnostics, analysis, edits and refactors. GliderTrace adds command execution, tests and .NET runtime evidence. TGlider covers TypeScript and JavaScript, Scout does repository search, and Keep holds shared project knowledge. <a href="https://glidermcp.com/">glidermcp.com</a></p>
+          <p>Local MCP tools for coding agents, which I build and maintain. Besides the three below, GliderTrace gives .NET runtime evidence and TGlider covers TypeScript and JavaScript. <a href="https://glidermcp.com/">glidermcp.com</a></p>
           <ul>
             <li>Glider - Roslyn-powered MCP server for C# navigation, references, call graphs, diagnostics, and preview-first refactoring; about 148K NuGet downloads (as of 2026-10-30).</li>
             <li>Scout (Rust) - incrementally updated local index with literal, regex and fuzzy search, tree-sitter declaration and structural search across nine languages, and optional on-device semantic search with GPU acceleration.</li>
-            <li>Keep (Rust) - HTTP and MCP document store on SQLite with workspaces, role-based access, scoped credentials with expiry and revocation, an audit log, and history-preserving schema migrations.</li>
-            <li>Release engineering for native binaries on Linux, macOS and Windows (x64 and arm64) via npm, Homebrew, NuGet and Docker Hub, built on a fleet of ephemeral self-hosted GitHub Actions runners.</li>
-            <li>Docker-based test harness that runs agents on the same tasks with and without the tools, in daily use during development.</li>
+            <li>Keep (Rust) - HTTP and MCP store for shared project knowledge on SQLite, with role-based access, scoped credentials and an audit log.</li>
+            <li>Release engineering for native binaries on Linux, macOS and Windows via npm, Homebrew, NuGet and Docker Hub, on self-hosted GitHub Actions runners.</li>
           </ul>
         </div>
       </section>
@@ -175,8 +195,7 @@
         <div>
           <h2>Education</h2>
           <ul>
-            <li><b>Moscow Aviation Institute (National Research University)</b><br><span>Master's degree, Computer Science — 2011–2013</span></li>
-            <li><b>Moscow Aviation Institute (National Research University)</b><br><span>Bachelor's degree, Computer Science — 2007–2011</span></li>
+            <li><b>Moscow Aviation Institute (National Research University)</b><br><span>Master's degree, Computer Science — 2011–2013</span><br><span>Bachelor's degree, Computer Science — 2007–2011</span></li>
           </ul>
         </div>
         <div>

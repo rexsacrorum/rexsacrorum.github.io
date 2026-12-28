@@ -249,7 +249,7 @@ section.block { padding-top: clamp(2.5rem, 6vw, 4rem); padding-bottom: clamp(2.5
   .flow li + li::before { content: "↓"; left: 0; top: -1.75rem; text-align: left; }
 }
 
-.projects { display: grid; gap: 2.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.projects { display: grid; gap: 2.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
 
 .project { display: flex; flex-direction: column; }
 .project header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-family: var(--mono); }
